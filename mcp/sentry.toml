@@ -1,0 +1,6 @@
+name = "Sentry"
+description = "Sentry's official remote MCP server — inspect issues, stack traces, releases, and run root-cause diagnostics."
+
+[transport]
+kind = "http"
+url = "https://mcp.sentry.dev/mcp"
